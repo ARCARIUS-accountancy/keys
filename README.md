@@ -6,7 +6,7 @@ handtekening van onze software controleert bij het gebruik van hun API's (OIDC `
 | Omgeving | URL |
 |---|---|
 | Test (acceptatie) | https://keys.arcarius-accountancy.be/jwks-acc.json |
-| Productie | https://keys.arcarius-accountancy.be/jwks-prod.json (later) |
+| Productie | https://keys.arcarius-accountancy.be/jwks-prod.json |
 
 Er staan hier geen geheime gegevens: de bijhorende private sleutels verlaten onze werkpost nooit.
 
